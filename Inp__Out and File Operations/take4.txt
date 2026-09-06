@@ -1,0 +1,51 @@
+Student Id,Country Code,Enrolled Year,Age,Gender,Experienced,Course Code,Engagement Month,Engagement Year,Engagement Type
+1           IN   2015   1 63MNJMC     53.33MARCH2023                          
+1           IN   2015   1 63MNPYC     66.67AUGUST2025                          
+2           US   2025   9 24MNJMC      6.67JULY2026                          
+2           US   2025   9 24MNPYC     73.33JANUARY2025                          
+3           GB   2017   1 23UNJMC     13.33APRIL2017                          
+3           GB   2017   1 23UNPYC     73.33NOVEMBER2019                          
+4           IN   2017   5 58FYJMC     53.33MARCH2019                          
+4           IN   2017   5 58FYPYC     73.33SEPTEMBER2022                          
+5           CN   2016   8 34FNJMC     26.67MARCH2026                          
+5           CN   2016   8 34FNPYC     66.67OCTOBER2022                          
+6           GB   2025   7 32MYJMC     53.33MAY 2025                          
+6           GB   2025   7 32MYPYC     33.33AUGUST2026                          
+7           AU   2026  10 35FNJMC     73.33SEPTEMBER2026                          
+7           AU   2026  10 35FNPYC     73.33APRIL2026                          
+8           US   2021   4 71FYJMC     33.33MARCH2025                          
+8           US   2021   4 71FYPYC     13.33FEBRUARY2024                          
+9           AU   2026   8 52FNJMC     66.67JUNE2026                          
+9           AU   2026   8 52FNPYC     53.33JANUARY2026                          
+10          CN   2017   7 52UYJMC     86.67JULY2019                          
+10          CN   2017   7 52UYPYC     86.67MARCH2021                          
+11          US   2021   3 71MNJMC     26.67APRIL2024                          
+11          US   2021   3 71MNPYC     93.33JULY2024                          
+12          IN   2021   2 22MYJMC     60.00MAY 2021                          
+12          IN   2021   2 22MYPYC     33.33OCTOBER2023                          
+13          GB   2017   9 44MNJMC     93.33AUGUST2021                          
+13          GB   2017   9 44MNPYC     73.33MARCH2019                          
+14          GB   2015   8 81MYJMC     40.00OCTOBER2018                          
+14          GB   2015   8 81MYPYC     20.00SEPTEMBER2020                          
+15          CN   2023   1 25MNJMC     26.67AUGUST2023                          
+15          CN   2023   1 25MNPYC     46.67FEBRUARY2024                          
+16          CN   2020   2 58FNJMC     26.67MARCH2024                          
+16          CN   2020   2 58FNPYC     40.00MAY 2024                          
+17          GB   2015   7 39MYJMC     26.67JUNE2015                          
+17          GB   2015   7 39MYPYC      6.67NOVEMBER2020                          
+18          US   2026   2 88UYJMC     80.00DECEMBER2026                          
+18          US   2026   2 88UYPYC     26.67SEPTEMBER2026                          
+19          GB   2022   2 54MYJMC     46.67JULY2026                          
+19          GB   2022   2 54MYPYC     93.33DECEMBER2025                          
+20          CN   2025   8 31FNJMC     53.33DECEMBER2025                          
+20          CN   2025   8 31FNPYC     53.33MAY 2025                          
+21          AU   2016  12 66UNJMC     33.33APRIL2026                          
+21          AU   2016  12 66UNPYC     93.33SEPTEMBER2022                          
+22          US   2020   1 28MYJMC      6.67FEBRUARY2022                          
+22          US   2020   1 28MYPYC     86.67AUGUST2022                          
+23          IN   2026   5 78UYJMC     60.00JANUARY2026                          
+23          IN   2026   5 78UYPYC     40.00SEPTEMBER2026                          
+24          IN   2018   3 55FYJMC     26.67NOVEMBER2023                          
+24          IN   2018   3 55FYPYC     26.67JANUARY2019                          
+25          US   2021   7 80MNJMC      6.67SEPTEMBER2024                          
+25          US   2021   7 80MNPYC     53.33SEPTEMBER2024                          

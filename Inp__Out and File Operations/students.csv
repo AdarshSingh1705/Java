@@ -1,0 +1,11 @@
+Student Id,Country Code,Enrolled Year,Age,Gender,Experienced,Course Code,Engagement Month,Engagement Year,Engagement Type
+1,CN,4,2026,85,U,true,JMC,SEPTEMBER,2026,Lecture 6
+1,CN,4,2026,85,U,true,PYC,SEPTEMBER,2026,Lecture 9
+2,CN,10,2017,28,F,true,JMC,AUGUST,2022,Lecture 3
+2,CN,10,2017,28,F,true,PYC,SEPTEMBER,2018,Lecture 7
+3,CN,7,2019,47,U,false,JMC,SEPTEMBER,2021,Lecture 11
+3,CN,7,2019,47,U,false,PYC,DECEMBER,2020,Lecture 9
+4,AU,9,2025,35,F,true,JMC,NOVEMBER,2025,Lecture 10
+4,AU,9,2025,35,F,true,PYC,SEPTEMBER,2025,Lecture 3
+5,IN,4,2023,56,F,false,JMC,DECEMBER,2023,Lecture 12
+5,IN,4,2023,56,F,false,PYC,JUNE,2025,Lecture 1

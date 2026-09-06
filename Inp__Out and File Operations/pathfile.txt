@@ -1,0 +1,4 @@
+Here is some data,
+For my file,
+jsut ot prove,
+using the fiels class and path are better!

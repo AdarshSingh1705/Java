@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/BankAccount/BankAccount.iml" filepath="$PROJECT_DIR$/BankAccount/BankAccount.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BankSystem_Autoboxing/BankSystem_Autoboxing.iml" filepath="$PROJECT_DIR$/BankSystem_Autoboxing/BankSystem_Autoboxing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CompositionChallenge/CompositionChallenge.iml" filepath="$PROJECT_DIR$/CompositionChallenge/CompositionChallenge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ComputerFactory/ComputerFactory.iml" filepath="$PROJECT_DIR$/ComputerFactory/ComputerFactory.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Fast-food-restaurant-app/Fast-food-restaurant-app.iml" filepath="$PROJECT_DIR$/Fast-food-restaurant-app/Fast-food-restaurant-app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GroceriesChallenge/GroceriesChallenge.iml" filepath="$PROJECT_DIR$/GroceriesChallenge/GroceriesChallenge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Inheritance/Inheritance.iml" filepath="$PROJECT_DIR$/Inheritance/Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InheritanceChallenge/InheritanceChallenge.iml" filepath="$PROJECT_DIR$/InheritanceChallenge/InheritanceChallenge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interfaces/Interfaces.iml" filepath="$PROJECT_DIR$/Interfaces/Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java.iml" filepath="$PROJECT_DIR$/.idea/Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Polymorphism/Polymorphism.iml" filepath="$PROJECT_DIR$/Polymorphism/Polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PolymorphismChallenge/PolymorphismChallenge.iml" filepath="$PROJECT_DIR$/PolymorphismChallenge/PolymorphismChallenge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ReportPorject/ReportPorject.iml" filepath="$PROJECT_DIR$/ReportPorject/ReportPorject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StoreFront_Abstraction_Practice/StoreFront_Abstraction_Practice.iml" filepath="$PROJECT_DIR$/StoreFront_Abstraction_Practice/StoreFront_Abstraction_Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TheObjectClass/TheObjectClass.iml" filepath="$PROJECT_DIR$/TheObjectClass/TheObjectClass.iml" />
+    </modules>
+  </component>
+</project>
